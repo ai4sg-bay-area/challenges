@@ -1,23 +1,500 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>AI4SocialGood</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI4SG Bay Area | AI For Social Good</title>
+
+<style>
+
+:root{
+    --primary:#0b5ed7;
+    --secondary:#198754;
+    --light:#f8f9fa;
+    --dark:#212529;
+    --accent:#ffc107;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.6;
+    color:var(--dark);
+    background:#fff;
+}
+
+header{
+    background:linear-gradient(135deg,#0b5ed7,#198754);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:1.2rem;
+    max-width:800px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 24px;
+    background:white;
+    color:#0b5ed7;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+}
+
+nav{
+    background:#fff;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    list-style:none;
+}
+
+nav li{
+    margin:15px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#0b5ed7;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    border-radius:10px;
+    padding:25px;
+    background:#fff;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#0b5ed7;
+}
+
+.highlight{
+    background:#f8f9fa;
+    border-left:5px solid #0b5ed7;
+    padding:20px;
+    margin:20px 0;
+}
+
+.event-box{
+    background:#e8f4ff;
+    border-radius:10px;
+    padding:25px;
+    text-align:center;
+}
+
+.benefits{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.benefit{
+    background:#f8f9fa;
+    padding:20px;
+    border-radius:8px;
+}
+
+footer{
+    background:#212529;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+footer a{
+    color:#ffc107;
+}
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2rem;
+}
+
+}
+
+</style>
 </head>
+
 <body>
 
-<h1>AI for Social Good</h1>
+<header>
+
+<h1>AI4SG Bay Area</h1>
 
 <p>
-Building technology that serves communities.
+Artificial Intelligence for Social Good
 </p>
 
 <p>
-Open Source • Education • Health • Accessibility
+Learn • Build • Share • Impact
+</p>
+
+<p style="margin-top:20px;">
+A community for students, educators, developers,
+researchers and technology enthusiasts interested
+in learning new skills, contributing to open source,
+and using technology for positive social impact.
+</p>
+
+<a class="btn"
+href="https://tinyurl.com/OSSchallenge"
+target="_blank">
+Register for Community Events
+</a>
+
+</header>
+
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#challenges">Challenges</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#benefits">Benefits</a></li>
+<li><a href="#join">Join Us</a></li>
+</ul>
+</nav>
+
+<section id="about">
+
+<h2 class="section-title">About AI4SG</h2>
+
+<div class="highlight">
+
+<p>
+AI4SG (AI For Social Good) is a community-led
+initiative focused on learning, collaboration,
+technical skill building, open-source software,
+creative problem solving, and community impact.
 </p>
 
 <p>
-Welcome to the AI4SocialGood Community.
+Whether you are a beginner or an experienced
+developer, there is a path for everyone to participate.
 </p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Upcoming Tech Talk</h2>
+
+<div class="event-box">
+
+<h3>Kickstarting Phase 1</h3>
+
+<h2>Microsoft Copilot Tech Talk</h2>
+
+<p>
+Community webinar and discussion session
+introducing practical AI tools and applications.
+</p>
+
+<br>
+
+<a class="btn"
+href="https://tinyurl.com/OSSchallenge"
+target="_blank">
+Register Here
+</a>
+
+</div>
+
+</section>
+
+<section id="challenges">
+
+<h2 class="section-title">Community Challenge Levels</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🟢 Level 1</h3>
+
+<h4>Community Learning</h4>
+
+<p>
+Attend technology talks and guest speaker
+sessions from industry professionals,
+universities and community leaders.
+</p>
+
+<p>
+Perfect for beginners and non-technical participants.
+</p>
+</div>
+
+<div class="card">
+<h3>🟡 Level 2</h3>
+
+<h4>Creative & Technical Writing</h4>
+
+<p>
+Write about topics you are passionate about,
+technology trends, learning experiences or
+creative ideas.
+</p>
+
+<p>
+Build communication and technical writing skills.
+</p>
+
+<p>
+Submission Deadline:
+<strong>December 17, 2026</strong>
+</p>
+
+</div>
+
+<div class="card">
+<h3>🔵 Level 3</h3>
+
+<h4>Open Source Projects</h4>
+
+<p>
+Participate in self-paced technical challenges
+and contribute to open-source projects.
+</p>
+
+<p>
+Practice GitHub workflows, AI development,
+software engineering and collaboration.
+</p>
+
+<p>
+Open through:
+<strong>February 28, 2027</strong>
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Featured Open Source Projects</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>AI4SG OSS</h3>
+
+<p>
+Reusable open-source components and learning projects.
+</p>
+
+<ul>
+<li>YouTube Transcript Extraction</li>
+<li>Ollama Integration</li>
+<li>Knowledge Base Generation</li>
+<li>Local AI Processing</li>
+<li>JSON Output</li>
+</ul>
+
+<br>
+
+<a href="https://github.com/ai4sg-bay-area"
+target="_blank">
+View Repository
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>Tech & Creative Contest</h3>
+
+<p>
+Challenge prompts, architecture examples,
+demo scripts and evaluation templates for
+community members.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="benefits">
+
+<h2 class="section-title">Why Participate?</h2>
+
+<div class="benefits">
+
+<div class="benefit">
+<h3>🚀 Build Skills</h3>
+<p>
+Practice GitHub, open-source collaboration,
+technical writing and AI technologies.
+</p>
+</div>
+
+<div class="benefit">
+<h3>🤝 Expand Your Network</h3>
+<p>
+Meet students, educators, engineers,
+researchers and community leaders.
+</p>
+</div>
+
+<div class="benefit">
+<h3>⭐ Showcase Your Work</h3>
+<p>
+Build a public portfolio and demonstrate
+your contributions.
+</p>
+</div>
+
+<div class="benefit">
+<h3>🏆 Recognition</h3>
+<p>
+Quarterly winner announcements with prizes
+and community recognition.
+</p>
+</div>
+
+<div class="benefit">
+<h3>🎓 Achievement Certificate</h3>
+<p>
+Successful completion of Level 3 challenges
+may qualify for an AI4SG Certificate of Achievement.
+</p>
+</div>
+
+<div class="benefit">
+<h3>💼 Career Growth</h3>
+<p>
+Discover
+future opportunities through the community through building.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Awards</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🥇 First Place</h3>
+<p>Starbucks Gift Card</p>
+</div>
+
+<div class="card">
+<h3>🥈 Second Place</h3>
+<p>Complimentary Crochet Gift</p>
+</div>
+
+<div class="card">
+<h3>🥉 Third Place</h3>
+<p>Complimentary Origami Gift</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="join">
+
+<h2 class="section-title">Join the Community</h2>
+
+<p style="text-align:center;max-width:800px;margin:auto;">
+
+AI4SG welcomes students, developers,
+educators, researchers, volunteers,
+career changers and lifelong learners.
+
+Join our events, contribute to projects,
+learn new technologies and create
+positive impact together.
+
+</p>
+
+<div style="text-align:center; margin-top:30px;">
+
+<a class="btn"
+href="https://tinyurl.com/OSSchallenge"
+target="_blank">
+Join AI4SG
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>AI4SG Bay Area</h3>
+
+<p>
+Artificial Intelligence for Social Good
+</p>
+
+<p style="margin-top:10px;">
+Empowering learning, collaboration and innovation.
+</p>
+
+<p style="margin-top:15px;">
+<a href="https://ai4sg-bay-area.github.io/challenges/">
+GitHub Organization
+</a>
+</p>
+
+</footer>
 
 </body>
 </html>
