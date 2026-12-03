@@ -3,156 +3,197 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI4SG Bay Area | AI For Social Good</title>
+
+<title>AI4SG Bay Area | Choose Your Path • Build Your Impact</title>
 
 <style>
 
 :root{
-    --primary:#0b5ed7;
-    --secondary:#198754;
-    --light:#f8f9fa;
-    --dark:#212529;
-    --accent:#ffc107;
+ --primary:#0b5ed7;
+ --secondary:#198754;
+ --light:#f8f9fa;
+ --dark:#212529;
+ --accent:#ffc107;
 }
 
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+html{
+ scroll-behavior:smooth;
 }
 
 body{
-    font-family:Arial, Helvetica, sans-serif;
-    line-height:1.6;
-    color:var(--dark);
-    background:#fff;
+ font-family:Arial, Helvetica, sans-serif;
+ line-height:1.6;
+ color:var(--dark);
+ background:#fff;
 }
 
 header{
-    background:linear-gradient(135deg,#0b5ed7,#198754);
-    color:white;
-    text-align:center;
-    padding:80px 20px;
+ background:linear-gradient(135deg,#0b5ed7,#198754);
+ color:white;
+ text-align:center;
+ padding:90px 20px;
 }
 
 header h1{
-    font-size:3rem;
-    margin-bottom:15px;
+ font-size:3rem;
+ margin-bottom:15px;
+}
+
+header .tagline{
+ font-size:1.5rem;
+ margin-bottom:20px;
 }
 
 header p{
-    font-size:1.2rem;
-    max-width:800px;
-    margin:auto;
+ max-width:850px;
+ margin:auto;
+ font-size:1.1rem;
 }
 
 .btn{
-    display:inline-block;
-    margin-top:25px;
-    padding:12px 24px;
-    background:white;
-    color:#0b5ed7;
-    text-decoration:none;
-    border-radius:6px;
-    font-weight:bold;
+ display:inline-block;
+ padding:14px 28px;
+ border-radius:30px;
+ text-decoration:none;
+ font-weight:bold;
+ margin-top:15px;
+}
+
+.btn-primary{
+ background:white;
+ color:#0b5ed7;
+}
+
+.linkedin-btn{
+ background:#0A66C2;
+ color:white;
+ border:2px solid white;
 }
 
 nav{
-    background:#fff;
-    box-shadow:0 2px 8px rgba(0,0,0,.1);
-    position:sticky;
-    top:0;
-    z-index:100;
+ background:#fff;
+ box-shadow:0 2px 8px rgba(0,0,0,.1);
+ position:sticky;
+ top:0;
+ z-index:100;
 }
 
 nav ul{
-    display:flex;
-    justify-content:center;
-    flex-wrap:wrap;
-    list-style:none;
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ list-style:none;
 }
 
 nav li{
-    margin:15px;
+ margin:15px;
 }
 
 nav a{
-    text-decoration:none;
-    color:#333;
-    font-weight:bold;
+ text-decoration:none;
+ color:#333;
+ font-weight:bold;
 }
 
 section{
-    padding:60px 20px;
-    max-width:1200px;
-    margin:auto;
+ padding:70px 20px;
+ max-width:1200px;
+ margin:auto;
 }
 
 .section-title{
-    text-align:center;
-    margin-bottom:40px;
-    color:#0b5ed7;
+ text-align:center;
+ margin-bottom:40px;
+ color:#0b5ed7;
 }
 
 .cards{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:25px;
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+ gap:25px;
 }
 
 .card{
-    border-radius:10px;
-    padding:25px;
-    background:#fff;
-    box-shadow:0 4px 12px rgba(0,0,0,.08);
+ border-radius:12px;
+ padding:25px;
+ background:#fff;
+ box-shadow:0 4px 12px rgba(0,0,0,.08);
 }
 
 .card h3{
-    margin-bottom:15px;
-    color:#0b5ed7;
+ color:#0b5ed7;
+ margin-bottom:15px;
 }
 
 .highlight{
-    background:#f8f9fa;
-    border-left:5px solid #0b5ed7;
-    padding:20px;
-    margin:20px 0;
+ background:#eef6ff;
+ border-left:5px solid #0b5ed7;
+ padding:25px;
+ border-radius:8px;
 }
 
 .event-box{
-    background:#e8f4ff;
-    border-radius:10px;
-    padding:25px;
-    text-align:center;
+ background:#e8f4ff;
+ border-radius:10px;
+ padding:30px;
+ text-align:center;
 }
 
 .benefits{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+ gap:20px;
 }
 
 .benefit{
-    background:#f8f9fa;
-    padding:20px;
-    border-radius:8px;
+ background:#f8f9fa;
+ padding:20px;
+ border-radius:8px;
+}
+
+.resource-link{
+ display:block;
+ margin-top:10px;
+ color:#0b5ed7;
+ text-decoration:none;
+ font-weight:bold;
 }
 
 footer{
-    background:#212529;
-    color:white;
-    text-align:center;
-    padding:40px 20px;
+ background:#212529;
+ color:white;
+ text-align:center;
+ padding:50px 20px;
 }
 
 footer a{
-    color:#ffc107;
+ color:#ffc107;
+ text-decoration:none;
+}
+
+pre{
+ background:#f4f4f4;
+ padding:10px;
+ border-radius:8px;
+ overflow:auto;
+ font-size:13px;
+ margin-top:10px;
 }
 
 @media(max-width:768px){
 
 header h1{
-    font-size:2rem;
+ font-size:2rem;
+}
+
+header .tagline{
+ font-size:1.2rem;
 }
 
 }
@@ -166,37 +207,52 @@ header h1{
 
 <h1>AI4SG Bay Area</h1>
 
-<p>
-Artificial Intelligence for Social Good
-</p>
+<div class="tagline">
+Choose Your Path • Build Your Impact
+</div>
 
 <p>
-Learn • Build • Share • Impact
-</p>
-
-<p style="margin-top:20px;">
 A community for students, educators, developers,
-researchers and technology enthusiasts interested
-in learning new skills, contributing to open source,
-and using technology for positive social impact.
+researchers, professionals and lifelong learners
+interested in Artificial Intelligence, Microsoft Copilot,
+GitHub and Open Source technologies.
 </p>
 
-<a class="btn"
+<br>
+
+<p>
+Discover opportunities. Create solutions.
+Contribute openly. Empower communities.
+</p>
+
+<a class="btn btn-primary"
 href="https://tinyurl.com/OSSchallenge"
 target="_blank">
-Register for Community Events
+Join Upcoming Event
+</a>
+
+<br>
+
+<a
+href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7455757432405999616"
+target="_blank"
+class="btn linkedin-btn">
+Subscribe to AI4SocialGood Newsletter
 </a>
 
 </header>
 
 <nav>
+
 <ul>
 <li><a href="#about">About</a></li>
-<li><a href="#challenges">Challenges</a></li>
+<li><a href="#journey">Journey</a></li>
+<li><a href="#copilot">Copilot</a></li>
 <li><a href="#projects">Projects</a></li>
-<li><a href="#benefits">Benefits</a></li>
-<li><a href="#join">Join Us</a></li>
+<li><a href="#community">Community</a></li>
+<li><a href="#join">Join</a></li>
 </ul>
+
 </nav>
 
 <section id="about">
@@ -206,15 +262,25 @@ Register for Community Events
 <div class="highlight">
 
 <p>
-AI4SG (AI For Social Good) is a community-led
-initiative focused on learning, collaboration,
-technical skill building, open-source software,
-creative problem solving, and community impact.
+AI4SG Bay Area is a community-driven initiative focused on
+Artificial Intelligence, Microsoft Copilot, GitHub and Open Source.
 </p>
 
+<br>
+
 <p>
-Whether you are a beginner or an experienced
-developer, there is a path for everyone to participate.
+Participants choose their own learning journey,
+discover opportunities aligned with their interests,
+share what they learn publicly and contribute
+to projects that matter to them.
+</p>
+
+<br>
+
+<p>
+There are no assigned projects.
+Participants explore, create, contribute
+and learn at their own pace.
 </p>
 
 </div>
@@ -227,18 +293,18 @@ developer, there is a path for everyone to participate.
 
 <div class="event-box">
 
-<h3>Kickstarting Phase 1</h3>
+<h3>Kickstarting AI4SG</h3>
 
-<h2>Microsoft Copilot Tech Talk</h2>
+<h2>Microsoft Copilot Discovery Session</h2>
 
 <p>
-Community webinar and discussion session
-introducing practical AI tools and applications.
+Explore practical ways to use Microsoft Copilot,
+GitHub Copilot and Open Source technologies.
 </p>
 
 <br>
 
-<a class="btn"
+<a class="btn btn-primary"
 href="https://tinyurl.com/OSSchallenge"
 target="_blank">
 Register Here
@@ -248,68 +314,88 @@ Register Here
 
 </section>
 
-<section id="challenges">
+<section id="journey">
 
-<h2 class="section-title">Community Challenge Levels</h2>
+<h2 class="section-title">
+AI4SG Community Journey
+</h2>
 
 <div class="cards">
 
 <div class="card">
-<h3>🟢 Level 1</h3>
 
-<h4>Community Learning</h4>
+<h3>🟢 Level 1: Discover</h3>
 
 <p>
-Attend technology talks and guest speaker
-sessions from industry professionals,
-universities and community leaders.
+Attend a webinar or community event.
 </p>
 
-<p>
-Perfect for beginners and non-technical participants.
-</p>
-</div>
-
-<div class="card">
-<h3>🟡 Level 2</h3>
-
-<h4>Creative & Technical Writing</h4>
+<ul>
+<li>Explore Microsoft Copilot</li>
+<li>Learn GitHub fundamentals</li>
+<li>Understand Open Source</li>
+<li>Meet community members</li>
+<li>Identify areas of interest</li>
+</ul>
 
 <p>
-Write about topics you are passionate about,
-technology trends, learning experiences or
-creative ideas.
-</p>
-
-<p>
-Build communication and technical writing skills.
-</p>
-
-<p>
-Submission Deadline:
-<strong>December 17, 2026</strong>
+Outcome:
+Discover opportunities and inspiration.
 </p>
 
 </div>
 
 <div class="card">
-<h3>🔵 Level 3</h3>
 
-<h4>Open Source Projects</h4>
+<h3>🟡 Level 2: Copilot Technical Writing</h3>
 
 <p>
-Participate in self-paced technical challenges
-and contribute to open-source projects.
+Create content that helps others learn Copilot,
+GitHub or Artificial Intelligence.
 </p>
 
-<p>
-Practice GitHub workflows, AI development,
-software engineering and collaboration.
-</p>
+<ul>
+<li>Fork AI4SG-Creative-Technical</li>
+<li>Create a personal branch</li>
+<li>Write an article or tutorial</li>
+<li>Use Copilot to assist research</li>
+<li>Submit a Pull Request</li>
+</ul>
 
 <p>
-Open through:
-<strong>February 28, 2027</strong>
+Suggested Topics
+</p>
+
+<ul>
+<li>My First GitHub Copilot Experience</li>
+<li>Top Copilot Prompts</li>
+<li>Learning GitHub with Copilot</li>
+<li>Prompt Engineering Basics</li>
+<li>Microsoft Copilot Productivity Tips</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>🔵 Level 3: Copilot & Open Source</h3>
+
+<p>
+Choose your own Open Source contribution path.
+</p>
+
+<ul>
+<li>Explore AI4SG-OSS</li>
+<li>Find a Good First Issue</li>
+<li>Create documentation fixes</li>
+<li>Fix bugs</li>
+<li>Improve workflows</li>
+<li>Submit Pull Requests</li>
+</ul>
+
+<p>
+Use Copilot to understand repositories,
+analyze code and accelerate contributions.
 </p>
 
 </div>
@@ -318,45 +404,160 @@ Open through:
 
 </section>
 
-<section id="projects">
+<section id="copilot">
 
-<h2 class="section-title">Featured Open Source Projects</h2>
+<h2 class="section-title">
+Microsoft Copilot Discovery Center
+</h2>
 
 <div class="cards">
+
+<div class="card">
+<h3>🚀 Microsoft Copilot</h3>
+<p>Explore Microsoft's AI companion.</p>
+<a class="resource-link"
+href="https://copilot.microsoft.com/"
+target="_blank">
+Open Microsoft Copilot
+</a>
+</div>
+
+<div class="card">
+<h3>📚 Microsoft Learn Copilot</h3>
+<p>Official Microsoft learning resources.</p>
+<a class="resource-link"
+href="https://learn.microsoft.com/copilot/"
+target="_blank">
+Learn Microsoft Copilot
+</a>
+</div>
+
+<div class="card">
+<h3>💻 GitHub Copilot</h3>
+<p>AI-powered coding assistance.</p>
+<a class="resource-link"
+href="https://github.com/features/copilot"
+target="_blank">
+Explore GitHub Copilot
+</a>
+</div>
+
+<div class="card">
+<h3>🎯 Good First Issues</h3>
+<p>Find contribution opportunities.</p>
+<a class="resource-link"
+href="https://goodfirstissue.dev/"
+target="_blank">
+Browse Issues
+</a>
+</div>
+
+<div class="card">
+<h3>🛠 GitHub Skills</h3>
+<p>Interactive GitHub learning experiences.</p>
+<a class="resource-link"
+href="https://skills.github.com/"
+target="_blank">
+Start Learning
+</a>
+</div>
+
+<div class="card">
+<h3>🌎 GitHub Explore</h3>
+<p>Discover trending repositories.</p>
+<a class="resource-link"
+href="https://github.com/explore"
+target="_blank">
+Explore Repositories
+</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Community Projects</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>AI4SG Creative Technical</h3>
+
+<p>
+A community repository for technical articles,
+tutorials, Copilot writeups and learning guides.
+</p>
+
+</div>
 
 <div class="card">
 
 <h3>AI4SG OSS</h3>
 
 <p>
-Reusable open-source components and learning projects.
+Open Source software projects, documentation,
+automation, AI experiments and community contributions.
 </p>
-
-<ul>
-<li>YouTube Transcript Extraction</li>
-<li>Ollama Integration</li>
-<li>Knowledge Base Generation</li>
-<li>Local AI Processing</li>
-<li>JSON Output</li>
-</ul>
-
-<br>
-
-<a href="https://github.com/ai4sg-bay-area"
-target="_blank">
-View Repository
-</a>
 
 </div>
 
 <div class="card">
 
-<h3>Tech & Creative Contest</h3>
+<h3>GitHub Good First Issues</h3>
 
 <p>
-Challenge prompts, architecture examples,
-demo scripts and evaluation templates for
-community members.
+Explore thousands of Open Source repositories
+and choose issues that align with your interests.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="community">
+
+<h2 class="section-title">
+Community Contributors & Guest Speakers
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>🎤 Guest Speakers</h3>
+
+<p>
+Industry professionals, educators,
+researchers and Open Source contributors
+sharing experiences and lessons learned.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🌎 Community Contributors</h3>
+
+<p>
+Community members contribute by writing articles,
+sharing demos, publishing repositories,
+creating documentation and sharing knowledge.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🚀 Build Your Own Path</h3>
+
+<p>
+Choose opportunities aligned with your interests.
+Explore, create, contribute and grow at your own pace.
 </p>
 
 </div>
@@ -373,75 +574,32 @@ community members.
 
 <div class="benefit">
 <h3>🚀 Build Skills</h3>
-<p>
-Practice GitHub, open-source collaboration,
-technical writing and AI technologies.
-</p>
+<p>Learn AI, GitHub and Open Source technologies.</p>
 </div>
 
 <div class="benefit">
-<h3>🤝 Expand Your Network</h3>
-<p>
-Meet students, educators, engineers,
-researchers and community leaders.
-</p>
+<h3>🤖 Copilot in Action</h3>
+<p>Use Microsoft Copilot and GitHub Copilot for research, writing and development.</p>
 </div>
 
 <div class="benefit">
 <h3>⭐ Showcase Your Work</h3>
-<p>
-Build a public portfolio and demonstrate
-your contributions.
-</p>
+<p>Create a public portfolio and demonstrate your growth.</p>
 </div>
 
 <div class="benefit">
 <h3>🏆 Recognition</h3>
-<p>
-Quarterly winner announcements with prizes
-and community recognition.
-</p>
-</div>
-
-<div class="benefit">
-<h3>🎓 Achievement Certificate</h3>
-<p>
-Successful completion of Level 3 challenges
-may qualify for an AI4SG Certificate of Achievement.
-</p>
+<p>Share your accomplishments with the community.</p>
 </div>
 
 <div class="benefit">
 <h3>💼 Career Growth</h3>
-<p>
-Discover
-future opportunities through the community through building.
-</p>
+<p>Build practical experience through real contributions.</p>
 </div>
 
-</div>
-
-</section>
-
-<section>
-
-<h2 class="section-title">Awards</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>🥇 First Place</h3>
-<p>Starbucks Gift Card</p>
-</div>
-
-<div class="card">
-<h3>🥈 Second Place</h3>
-<p>Complimentary Crochet Gift</p>
-</div>
-
-<div class="card">
-<h3>🥉 Third Place</h3>
-<p>Complimentary Origami Gift</p>
+<div class="benefit">
+<h3>🌎 Create Impact</h3>
+<p>Apply technology to meaningful community challenges.</p>
 </div>
 
 </div>
@@ -452,24 +610,27 @@ future opportunities through the community through building.
 
 <h2 class="section-title">Join the Community</h2>
 
-<p style="text-align:center;max-width:800px;margin:auto;">
-
-AI4SG welcomes students, developers,
-educators, researchers, volunteers,
-career changers and lifelong learners.
-
-Join our events, contribute to projects,
-learn new technologies and create
-positive impact together.
-
+<p style="text-align:center;max-width:900px;margin:auto;">
+Attend an event. Write an article.
+Contribute to Open Source.
+Learn publicly and build your impact.
 </p>
 
-<div style="text-align:center; margin-top:30px;">
+<div style="text-align:center;margin-top:30px;">
 
-<a class="btn"
+<a class="btn btn-primary"
 href="https://tinyurl.com/OSSchallenge"
 target="_blank">
 Join AI4SG
+</a>
+
+<br>
+
+<a
+href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7455757432405999616"
+target="_blank"
+class="btn linkedin-btn">
+Subscribe to Newsletter
 </a>
 
 </div>
@@ -481,16 +642,22 @@ Join AI4SG
 <h3>AI4SG Bay Area</h3>
 
 <p>
-Artificial Intelligence for Social Good
+Choose Your Path • Build Your Impact
 </p>
 
 <p style="margin-top:10px;">
-Empowering learning, collaboration and innovation.
+Artificial Intelligence for Social Good
 </p>
 
-<p style="margin-top:15px;">
-<a href="https://ai4sg-bay-area.github.io/challenges/">
+<p style="margin-top:20px;">
+<a href="https://github.com/ai4sg-bay-area">
 GitHub Organization
+</a>
+</p>
+
+<p style="margin-top:10px;">
+<a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7455757432405999616">
+LinkedIn Newsletter
 </a>
 </p>
 
